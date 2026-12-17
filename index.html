@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oposicions A1 · Temari i tests</title>
+<meta name="description" content="Temari, tests i repàs per a les oposicions del cos superior de la Generalitat de Catalunya (A1).">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Obre el menú">☰</button>
+  <a class="brand" href="#/">Oposicions A1</a>
+  <form class="search" id="searchForm" role="search">
+    <input id="searchInput" type="search" placeholder="Cerca al temari (p. ex. excedència, recurs especial…)" aria-label="Cerca al temari" autocomplete="off">
+  </form>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Navegació">
+    <a href="#/" data-nav="inici">🏠 Inici i progrés</a>
+    <a href="#/pla" data-nav="pla">🗓️ Pla d'estudi</a>
+    <a href="#/repas" data-nav="repas">🔁 Repàs espaiat <span class="badge" id="dueBadge" hidden></span></a>
+    <a href="#/test/mixt" data-nav="mixt">🎲 Test mixt</a>
+    <div class="nav-title">Blocs</div>
+    <div id="blocNav"></div>
+    <div class="nav-title">Dades</div>
+    <a href="#/dades" data-nav="dades">💾 Exporta / importa el progrés</a>
+    <a id="historyLink" target="_blank" rel="noopener">📜 Historial de canvis</a>
+  </nav>
+  <main id="app" tabindex="-1"><p class="loading">Carregant el temari…</p></main>
+</div>
+<script src="vendor/marked.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
